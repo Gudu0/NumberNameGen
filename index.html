@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>My Awesome Space</title>
+        <link rel="stylesheet" href="styles.css">
+        <!-- <script src="https://cdn.jsdelivr.net/npm/eruda"></script>
+        <script>eruda.init();</script> -->
+    </head>
+    <body>
+        <main class="container">
+            <!-- Settings trigger sits top-right of the header area -->
+            <div class="page-header">
+                <h1>My awesome space</h1>
+                <button id="settingsBtn" type="button" aria-label="Open settings">⚙︎</button>
+            </div>
+
+            <div class="calculator-card">
+                <div class="input-group">
+                    <div class="input-group">
+                        <label for="numberInput">Input Number</label>
+                        <input type="text" id="numberInput" class="valueInput" inputmode="numeric" required placeholder=" e.g. 1,000">
+                    </div>
+                    <div class="input-group">
+                        <label for="exponentInput">Input Exponent (10^what)</label>
+                        <input type="text" id="exponentInput" class="valueInput" inputmode="numeric" required placeholder=" e.g. 1,000 (but exponent)">
+                    </div>
+                    <div class="input-group">
+                        <label for="illionInput">Input Illion</label>
+                        <input type="text" id="illionInput" class="valueInput" inputmode="numeric" required placeholder=" e.g. 1,000 (but illion)">
+                    </div>
+
+                    <button id="solveButton" type="button">Solve</button>
+
+                    <div class="result-box">
+                        <span class="label">Conway-Guy Name:</span>
+                        <span id="latinName">...</span>
+                        <button type="button" id="stt" disabled>Speak</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- ── Settings Modal ── -->
+        <div id="settingsOverlay" class="modal-overlay" aria-hidden="true">
+            <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+                <div class="modal-header">
+                    <h2 id="modalTitle">Settings</h2>
+                    <button id="closeModal" class="close-btn" type="button" aria-label="Close settings">✕</button>
+                </div>
+                <div class="modal-body">
+                    <label class="checkbox-row">
+                        <input type="checkbox" id="optionA" checked>
+                        <span>Auto-Solve</span>
+                    </label>
+                    <label class="checkbox-row">
+                        <input type="checkbox" id="optionB">
+                        <span>Auto-speak result</span>
+                    </label>
+                    <label class="checkbox-row">
+                        <input type="checkbox" id="optionC">
+                        <span>Long Mode</span>
+                    </label>
+                    <label class="checkbox-row">
+                        <input type="checkbox" id="optionD">
+                        <span>Dark mode</span>
+                    </label>
+                    <label class="checkbox-row">
+                        <input type="checkbox" id="optionE">
+                        <span>Enable Number Input</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <script src="scripts.js"></script>
+    </body>
+</html>
